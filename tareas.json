@@ -1,0 +1,5 @@
+[
+  { "id": 1, "text": "Aprender jQuery", "completed": false },
+  { "id": 2, "text": "Hacer ejercicios", "completed": true },
+  { "id": 3, "text": "Practicar AJAX", "completed": false }
+]

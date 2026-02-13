@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO jQuery - Curso Completo</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>TODO List con jQuery</h1>
+
+        <div class="input-section">
+            <input type="text" id="todoInput" placeholder="Nueva tarea...">
+            <button id="addBtn">Añadir</button>
+        </div>
+
+        <div class="search-section">
+            <input type="text" id="searchInput" placeholder="Buscar tarea...">
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">Todas</button>
+            <button class="filter-btn" data-filter="active">Activas</button>
+            <button class="filter-btn" data-filter="completed">Completadas</button>
+        </div>
+
+        <ul id="todoList"></ul>
+
+        <div class="ajax-section">
+            <button id="loadBtn">Cargar tareas de ejemplo</button>
+            <button id="loadApiBtn" style="background:#2196F3; color:white;">Cargar desde API (Extra)</button>
+        </div>
+
+        <div class="footer">
+            <span id="stats">0 tareas pendientes</span>
+            <button id="clearBtn">Limpiar completadas</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
